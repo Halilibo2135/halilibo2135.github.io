@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayan Pyramid — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0b2218;
+      --card: #123325;
+      --border: #d9a738;
+      --gold: #ffe066;
+      --jade: #5ff2d6;
+      --text: #eef7f1;
+      --muted: #b6d6c3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Trebuchet MS", sans-serif;
+      background: radial-gradient(circle at top, #174532 0%, var(--bg) 70%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: linear-gradient(180deg, rgba(22, 54, 37, 0.96), rgba(11, 30, 21, 0.98));
+      border: 2px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.45);
+    }
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid rgba(255, 224, 102, 0.25);
+      padding-bottom: 16px;
+      margin-bottom: 22px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      color: var(--gold);
+      letter-spacing: 0.02em;
+    }
+    .dev-line {
+      font-size: 13px;
+      color: var(--jade);
+      margin-top: 4px;
+    }
+    .lang-tabs {
+      display: inline-flex;
+      gap: 8px;
+    }
+    .lang-tab {
+      border: 1.5px solid rgba(95, 242, 214, 0.45);
+      background: rgba(7, 20, 13, 0.7);
+      color: var(--text);
+      font-weight: 800;
+      font-size: 13px;
+      padding: 7px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .lang-tab.active {
+      background: linear-gradient(135deg, rgba(245, 197, 66, 0.35), rgba(26, 188, 156, 0.4));
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+    h2 {
+      font-size: 17px;
+      color: var(--gold);
+      margin: 22px 0 8px;
+    }
+    p, li {
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    a {
+      color: var(--jade);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .hidden { display: none; }
+    .footer {
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 224, 102, 0.2);
+      font-size: 12.5px;
+      color: #8cb89f;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="top-bar">
+      <div>
+        <h1>MAYAN PYRAMID</h1>
+        <div class="dev-line">Cepte Apps • Privacy Policy / Gizlilik Politikası</div>
+      </div>
+      <div class="lang-tabs" role="tablist">
+        <button type="button" id="tab-tr" class="lang-tab active" onclick="setLang('tr')">Türkçe (TR)</button>
+        <button type="button" id="tab-en" class="lang-tab" onclick="setLang('en')">English (EN)</button>
+      </div>
+    </div>
+
+    <!-- TÜRKÇE -->
+    <section id="content-tr">
+      <p><strong>Son Güncelleme:</strong> 8 Aralık 2026</p>
+      <p>
+        Bu Gizlilik Politikası, <strong>Cepte Apps</strong> tarafından geliştirilen <strong>Mayan Pyramid</strong> mobil oyunu için geçerlidir.
+        Oyuncularımızın gizliliğine önem veriyoruz.
+      </p>
+
+      <h2>1. Toplanan Veriler</h2>
+      <p>
+        <strong>Mayan Pyramid</strong> herhangi bir kullanıcı hesabı gerektirmez ve ad, e-posta, konum, rehber, fotoğraf veya kimlik bilgisi gibi
+        <strong>kişisel verilerinizi toplamaz, saklamaz veya üçüncü taraflarla paylaşmaz</strong>.
+      </p>
+
+      <h2>2. Cihaz İçi Yerel Depolama</h2>
+      <p>Oyun yalnızca kendi cihazınızda (yerel depolama / <code>localStorage</code>) aşağıdaki oyun verilerini saklar:</p>
+      <ul>
+        <li>En yüksek skor ve ulaşılan en yüksek kat bilgisi</li>
+        <li>Ses açma / kapatma tercihi</li>
+        <li>Seçilen dil tercihi (TR, EN, ES, PT, DE, FR)</li>
+      </ul>
+      <p>Bu veriler cihazınızdan dışarı gönderilmez; uygulamayı kaldırdığınızda cihazınızdan silinir.</p>
+
+      <h2>3. Reklamlar ve Üçüncü Taraf Hizmetler</h2>
+      <p>
+        Oyunun mevcut sürümünde üçüncü taraf reklam SDK'sı veya kullanıcı takip aracı bulunmamaktadır.
+        Gelecekteki sürümlerde (örneğin Google AdMob gibi) reklam hizmetleri eklenirse, bu gizlilik politikası güncellenecek ve kullanıcılar bilgilendirilecektir.
+      </p>
+
+      <h2>4. Çocukların Gizliliği</h2>
+      <p>
+        Oyunumuz tüm yaş gruplarına uygundur ve 13 yaş altındaki çocuklardan bilerek hiçbir kişisel bilgi toplamaz.
+      </p>
+
+      <h2>5. Politika Değişiklikleri</h2>
+      <p>
+        Bu gizlilik politikası gerektiğinde güncellenebilir. Güncel sürüm her zaman bu sayfada yayınlanır.
+      </p>
+
+      <h2>6. İletişim</h2>
+      <p>
+        Gizlilik politikamız veya oyun hakkında her türlü soru için bize ulaşabilirsiniz:<br />
+        <strong>Geliştirici:</strong> Cepte Apps<br />
+        <strong>E-posta:</strong> <a href="mailto:halilsoftware35@gmail.com">halilsoftware35@gmail.com</a>
+      </p>
+    </section>
+
+    <!-- ENGLISH -->
+    <section id="content-en" class="hidden">
+      <p><strong>Last Updated:</strong> December 8, 2026</p>
+      <p>
+        This Privacy Policy applies to the mobile game <strong>Mayan Pyramid</strong>, developed by <strong>Cepte Apps</strong>.
+        We respect and protect your privacy.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <p>
+        <strong>Mayan Pyramid</strong> does not require account registration and <strong>does not collect, store, or share any personal information</strong>
+        such as your name, email address, location, contacts, photos, or device identifiers.
+      </p>
+
+      <h2>2. Local Device Storage</h2>
+      <p>The game stores only basic gameplay preferences locally on your device (<code>localStorage</code>):</p>
+      <ul>
+        <li>High score and highest floor reached</li>
+        <li>Audio mute / unmute preference</li>
+        <li>Selected language preference (TR, EN, ES, PT, DE, FR)</li>
+      </ul>
+      <p>This data never leaves your device and is removed when you uninstall the app.</p>
+
+      <h2>3. Advertising &amp; Third-Party Services</h2>
+      <p>
+        The current version of the game does not include third-party advertising SDKs or analytics/tracking tools.
+        If advertising services (such as Google AdMob) are introduced in a future update, this Privacy Policy will be updated accordingly.
+      </p>
+
+      <h2>4. Children's Privacy</h2>
+      <p>
+        Our game is suitable for general audiences and does not knowingly collect any personal data from children under 13.
+      </p>
+
+      <h2>5. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. The latest version will always be available on this page.
+      </p>
+
+      <h2>6. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy or the game, please contact us:<br />
+        <strong>Developer:</strong> Cepte Apps<br />
+        <strong>Email:</strong> <a href="mailto:halilsoftware35@gmail.com">halilsoftware35@gmail.com</a>
+      </p>
+    </section>
+
+    <div class="footer">© 2026 Cepte Apps — Mayan Pyramid</div>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var isTr = lang === 'tr';
+      document.documentElement.lang = isTr ? 'tr' : 'en';
+      document.getElementById('content-tr').classList.toggle('hidden', !isTr);
+      document.getElementById('content-en').classList.toggle('hidden', isTr);
+      document.getElementById('tab-tr').classList.toggle('active', isTr);
+      document.getElementById('tab-en').classList.toggle('active', !isTr);
+    }
+    (function initLang() {
+      var nav = (navigator.language || 'en').toLowerCase();
+      setLang(nav.startsWith('tr') ? 'tr' : 'en');
+    })();
+  </script>
+</body>
+</html>
